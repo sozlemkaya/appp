@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS EC2 Nginx App</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 flex items-center justify-center min-h-screen p-4">
+
+    <div class="w-full max-w-xl bg-white shadow-2xl rounded-xl p-8 md:p-12 text-center border-t-4 border-indigo-600">
+        
+        <!-- Header Section -->
+        <h1 class="text-4xl font-extrabold text-gray-900 mb-4">
+            🚀 Nginx is Serving!
+        </h1>
+        <p class="text-xl text-indigo-600 mb-6 font-semibold">
+            On AWS EC2 Instance
+        </p>
+        
+        <!-- Status Card -->
+        <div class="bg-indigo-50 p-6 rounded-lg shadow-inner mb-8">
+            <p class="text-lg text-gray-700">
+                Congratulations! You have successfully configured Nginx as a web server on your Amazon EC2 instance.
+            </p>
+        </div>
+
+        <!-- Details Section -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
+            
+            <div class="flex items-center space-x-3 p-3 bg-white rounded-lg shadow-md">
+                <svg class="w-6 h-6 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                <div>
+                    <p class="text-sm font-medium text-gray-500">Service</p>
+                    <p class="text-base font-semibold text-gray-800">Nginx Web Server</p>
+                </div>
+            </div>
+
+            <div class="flex items-center space-x-3 p-3 bg-white rounded-lg shadow-md">
+                <svg class="w-6 h-6 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.5 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.5-3-9s1.343-9 3-9m-9 9h6"></path></svg>
+                <div>
+                    <p class="text-sm font-medium text-gray-500">Platform</p>
+                    <p class="text-base font-semibold text-gray-800">AWS EC2</p>
+                </div>
+            </div>
+            
+        </div>
+        
+        <!-- Footer -->
+        <p class="mt-8 text-sm text-gray-500">
+            This deployment uses the default HTTP port (80). Remember to enable port 80 in your EC2 Security Group!
+        </p>
+        
+    </div>
+
+</body>
+</html>
